@@ -439,7 +439,7 @@ export const siteContent = {
         id: "presenter-certificate",
         title: "Presenter Certificate",
         description: "Access and download presenter certificates for IConSCEPT 2026.",
-        href: "https://drive.google.com/drive/folders/1F0OPZcifXMW-j6x3rOew6AjYEpIJ8wjq",
+        href: "https://drive.google.com/drive/folders/18MijG2aG_b2w4Xg_rQDKWARjDd1OGftU",
         linkLabel: "Download Certificate",
       },
       {
