@@ -7,6 +7,7 @@ import {
   LocationMarkerIcon,
   OfficeBuildingIcon,
 } from "@heroicons/react/outline";
+import DownloadsCard from "../components/common/DownloadsCard";
 import MotionReveal from "../components/common/MotionReveal";
 import ReviewStatusNoticeCard from "../components/common/ReviewStatusNoticeCard";
 import Section from "../components/common/Section";
@@ -55,6 +56,20 @@ function BrochureDownloadLink({ className, children }) {
 }
 
 const HOME_ANNOUNCEMENTS = [
+  {
+    text: "Presenter certificates are now available.",
+    highlight: true,
+    badge: "New",
+    href: siteContent.downloads.items[0].href,
+    linkLabel: "Download Certificate",
+  },
+  {
+    text: "Registration payment receipts are now available.",
+    highlight: true,
+    badge: "New",
+    href: siteContent.downloads.items[1].href,
+    linkLabel: "Download Receipt",
+  },
   {
     text: "Paper review status update: decisions communicated on or before 02.11.2026.",
     highlight: true,
@@ -465,7 +480,7 @@ export default function Home() {
                             <a
                               href={announcement.href}
                               target={announcement.href.startsWith("http") ? "_blank" : undefined}
-                              rel={announcement.href.startsWith("http") ? "noreferrer" : undefined}
+                              rel={announcement.href.startsWith("http") ? "noopener noreferrer" : undefined}
                               className="font-semibold text-primary-600 underline underline-offset-4 hover:text-primary-700"
                             >
                               {announcement.linkLabel}
@@ -489,6 +504,7 @@ export default function Home() {
 
       <Section customPaddings="pt-10 pb-12 md:pt-12 md:pb-14 lg:pt-14 lg:pb-16">
         <div className="container">
+          <DownloadsCard className="mb-8" delay={0.02} />
           <ReviewStatusNoticeCard className="mb-10" delay={0.04} />
 
           <div className="grid gap-8 lg:grid-cols-[minmax(0,7fr)_minmax(0,3fr)] lg:gap-10">

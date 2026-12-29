@@ -430,6 +430,27 @@ export const siteContent = {
     committee: "Organizing Committee",
     conference: "ICONSCEPT 2026",
   },
+  downloads: {
+    tag: "Conference Downloads",
+    title: "Certificates & Receipts",
+    text: "Download your IConSCEPT 2026 presenter certificate and registration payment receipt from the Google Drive folders below.",
+    items: [
+      {
+        id: "presenter-certificate",
+        title: "Presenter Certificate",
+        description: "Access and download presenter certificates for IConSCEPT 2026.",
+        href: "https://drive.google.com/drive/folders/1F0OPZcifXMW-j6x3rOew6AjYEpIJ8wjq",
+        linkLabel: "Download Certificate",
+      },
+      {
+        id: "receipt",
+        title: "Registration Receipt",
+        description: "Access and download final registration payment receipts for IConSCEPT 2026.",
+        href: "https://drive.google.com/drive/folders/1DN7CteWSNKTocItPj14ucp62KMhVG6rR",
+        linkLabel: "Download Receipt",
+      },
+    ],
+  },
   importantDates2026: [
     { label: "Last date for paper submission", value: "07.10.2026", status: "Confirmed" },
     { label: "Notification of acceptance", value: "02.11.2026", status: "Updated" },

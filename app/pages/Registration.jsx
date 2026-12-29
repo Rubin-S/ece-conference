@@ -1,3 +1,4 @@
+import DownloadsCard from "../components/common/DownloadsCard";
 import Heading from "../components/common/Heading";
 import MotionReveal from "../components/common/MotionReveal";
 import Section from "../components/common/Section";
@@ -48,6 +49,8 @@ export default function Registration() {
             title="Registration fees for IConSCEPT 2026"
             text={registration.notice}
           />
+
+          <DownloadsCard className="mb-8" delay={0.02} />
 
           <div className="grid gap-8 lg:grid-cols-[1.1fr,0.9fr]">
             <div className="space-y-6">
