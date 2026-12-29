@@ -88,7 +88,7 @@ html {
     display: flex;
     width: max-content;
     will-change: transform;
-    animation: announcement-marquee 32s linear infinite;
+    animation: announcement-marquee 60s linear infinite;
   }
 
   .announcement-highlight {
